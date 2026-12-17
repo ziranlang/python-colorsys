@@ -16,7 +16,7 @@ static Value convert(Value operation, Value args) {
   double c[3];
   for (int n = 0; n < 3; n++) {
     Value value = py_require_arg(args, count, n, kw, names[n]);
-    if (!zxv_is_number(value) && !zx_equal(zxv_typeof(value), zx("boolean"))) {
+    if (!py_is_real(value)) {
       py_throw("TypeError", "color coordinates must be real numbers");
     }
     c[n] = zx_number(value);
