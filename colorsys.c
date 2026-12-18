@@ -29,16 +29,10 @@ static Value convert(Value operation, Value args) {
 }
 
 static void zx_module_init(void) {
-  zxv_export("rgb_to_yiq", zxv_bind(convert, zx(ZX_RGB_TO_YIQ)),
-             "(r: number, g: number, b: number) => [number, number, number]");
-  zxv_export("yiq_to_rgb", zxv_bind(convert, zx(ZX_YIQ_TO_RGB)),
-             "(y: number, i: number, q: number) => [number, number, number]");
-  zxv_export("rgb_to_hls", zxv_bind(convert, zx(ZX_RGB_TO_HLS)),
-             "(r: number, g: number, b: number) => [number, number, number]");
-  zxv_export("hls_to_rgb", zxv_bind(convert, zx(ZX_HLS_TO_RGB)),
-             "(h: number, l: number, s: number) => [number, number, number]");
-  zxv_export("rgb_to_hsv", zxv_bind(convert, zx(ZX_RGB_TO_HSV)),
-             "(r: number, g: number, b: number) => [number, number, number]");
-  zxv_export("hsv_to_rgb", zxv_bind(convert, zx(ZX_HSV_TO_RGB)),
-             "(h: number, s: number, v: number) => [number, number, number]");
+  zxv_export("rgb_to_yiq", zxv_bind(convert, zx(ZX_RGB_TO_YIQ)));
+  zxv_export("yiq_to_rgb", zxv_bind(convert, zx(ZX_YIQ_TO_RGB)));
+  zxv_export("rgb_to_hls", zxv_bind(convert, zx(ZX_RGB_TO_HLS)));
+  zxv_export("hls_to_rgb", zxv_bind(convert, zx(ZX_HLS_TO_RGB)));
+  zxv_export("rgb_to_hsv", zxv_bind(convert, zx(ZX_RGB_TO_HSV)));
+  zxv_export("hsv_to_rgb", zxv_bind(convert, zx(ZX_HSV_TO_RGB)));
 }
