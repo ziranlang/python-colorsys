@@ -4,8 +4,8 @@
   "license": "BSD-3-Clause",
   "description": "Python interfaces for colorsys.",
   "dependencies": {
-    "ziran/color": "81b2e49a0b96c761a0f6c72f8b55bca27c954efd",
-    "ziran/python": "04f4c97cb4018ead894edbb4d3d7828e5b7001fd"
+    "ziran/color": "feefa1a39f1b20cbce4cf2668e7f13362c5e4c34",
+    "ziran/python": "88f7265a2cad30db68c2bf5d36704449aba4e3ff"
   },
   "entries": {
     "colorsys": {
