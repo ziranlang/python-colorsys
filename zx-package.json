@@ -5,7 +5,7 @@
   "description": "Python interfaces for colorsys.",
   "dependencies": {
     "ziran/color": "81b2e49a0b96c761a0f6c72f8b55bca27c954efd",
-    "ziran/python": "5f3b8307c3ece05dbdd05a18b1efa81dcd6ffbaa"
+    "ziran/python": "ffafbaab9e019ef83551a310202c04e51babf3a5"
   },
   "entries": {
     "colorsys": {
